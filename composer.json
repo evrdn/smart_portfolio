@@ -1,10 +1,10 @@
 {
-    "name": "yiisoft/yii2-app-basic",
-    "description": "Yii 2 Basic Project Template",
-    "keywords": ["yii2", "framework", "basic", "project template"],
-    "homepage": "https://www.yiiframework.com/",
+    "name": "evrdn/smart-portfolio",
+    "description": "Smart portfolio manager",
+    "keywords": ["yii2", "framework", "crypto", "portfolio"],
+    "homepage": "https://github.com/evrdn/smart_portfolio",
     "type": "project",
-    "license": "BSD-3-Clause",
+    "license": ["BSD-3-Clause","MIT"],
     "support": {
         "issues": "https://github.com/yiisoft/yii2/issues?state=open",
         "forum": "https://www.yiiframework.com/forum/",
